@@ -1,0 +1,9 @@
+services:
+  parser:
+    build: .
+    container_name: marketplace-news-parser
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data

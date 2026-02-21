@@ -1,0 +1,16 @@
+[Unit]
+Description=Marketplace News Parser (Node.js)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/marketplace-news-parser
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+EnvironmentFile=/opt/marketplace-news-parser/.env
+
+[Install]
+WantedBy=multi-user.target
