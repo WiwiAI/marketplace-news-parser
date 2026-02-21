@@ -1,5 +1,9 @@
 # Marketplace News Parser
 
+![CI](https://github.com/WiwiAI/marketplace-news-parser/actions/workflows/ci.yml/badge.svg)
+![Node](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Автономный Node.js-проект для сбора новостей о маркетплейсах из RSS/HTML, фильтрации по ключевым словам и отправки в Telegram.
 
 > Подходит как проект для портфолио: самостоятельный сервис, готовый к деплою на VPS/VDS через systemd или Docker.
@@ -186,4 +190,4 @@ docker logs -f marketplace-news-parser
 
 ## 🧾 Лицензия
 
-MIT (добавь `LICENSE` в репозиторий при публикации).
+Проект распространяется по лицензии **MIT**. См. файл [LICENSE](./LICENSE).
